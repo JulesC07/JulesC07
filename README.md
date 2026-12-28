@@ -27,21 +27,25 @@
 
 ### About Me
 
-* 💼 **Current Focus:** Open to exciting opportunities, backend/full-stack roles, and tech collaborations.
-* 🎓 **Background:** Computer Science graduate with hands-on experience in distributed systems & multi-platform apps.
-* 📚 **Currently Learning:** Cloud-Native Architecture, Microservices patterns, and scalable Design Systems.
-* 💡 **Philosophy:** *"Clean code isn't just about making it work; it's about making it last."*
+* **Current Focus:** Open to exciting opportunities, backend/full-stack roles, and tech collaborations.
+* **Background:** Computer Science graduate with hands-on experience in distributed systems & multi-platform apps.
+* **Currently Learning:** Cloud-Native Architecture, Microservices patterns, and scalable Design Systems.
+* **Philosophy:** *"Clean code isn't just about making it work; it's about making it last."*
 
 ---
 
 ### Tech Stack & Tools
-**Backend & Infrastructure**  
+**Cloud && Infrastructure**  
+![Terraform](https://img.shields.io/badge/Terraform-2496ED?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Backend**  
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
