@@ -18,16 +18,12 @@
 
 ---
 
-### À propos de moi
-# Hi there, I'm Jules ILBOUDO 👋
+# Jules ILBOUDO 
 
 **Software Engineer** passionate about building scalable, high-performance web, mobile, and backend systems.  
 
----
-
-### About Me
-
 * **Current Focus:** Open to exciting opportunities, backend/full-stack roles, and tech collaborations.
+* **Currently learning:** Cloud infrastructure and DevOps
 * **Background:** Computer Science graduate with hands-on experience in distributed systems & multi-platform apps.
 * **Currently Learning:** Cloud-Native Architecture, Microservices patterns, and scalable Design Systems.
 * **Philosophy:** *"Clean code isn't just about making it work; it's about making it last."*
